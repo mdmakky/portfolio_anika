@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anika Tabassum - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#d946ef',
+                        secondary: '#8b5cf6',
+                        accent: '#ec4899',
+                    },
+                    fontFamily: {
+                        playfair: ['"Playfair Display"', 'serif'],
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Enhanced Navigation with Tailwind -->
+    <nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-purple-100 shadow-lg transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <div class="logo-animated font-playfair text-2xl sm:text-3xl font-bold bg-gradient-to-r from-primary via-secondary to-accent bg-clip-text text-transparent">
+                        Anika Tabassum
+                    </div>
+                    <span class="sparkle text-xl">✨</span>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-1 lg:space-x-2">
+                    <a href="#home" class="nav-link-enhanced px-4 py-2 rounded-full text-gray-700 hover:text-primary transition-all duration-300 font-medium relative group">
+                        <span class="relative z-10">Home</span>
+                        <span class="absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></span>
+                    </a>
+                    <a href="#about" class="nav-link-enhanced px-4 py-2 rounded-full text-gray-700 hover:text-primary transition-all duration-300 font-medium relative group">
+                        <span class="relative z-10">About</span>
+                        <span class="absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></span>
+                    </a>
+                    <a href="#skills" class="nav-link-enhanced px-4 py-2 rounded-full text-gray-700 hover:text-primary transition-all duration-300 font-medium relative group">
+                        <span class="relative z-10">Skills</span>
+                        <span class="absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></span>
+                    </a>
+                    <a href="#projects" class="nav-link-enhanced px-4 py-2 rounded-full text-gray-700 hover:text-primary transition-all duration-300 font-medium relative group">
+                        <span class="relative z-10">Projects</span>
+                        <span class="absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></span>
+                    </a>
+                    <a href="#experience" class="nav-link-enhanced px-4 py-2 rounded-full text-gray-700 hover:text-primary transition-all duration-300 font-medium relative group">
+                        <span class="relative z-10">Experience</span>
+                        <span class="absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></span>
+                    </a>
+                    <a href="#contact" class="nav-link-enhanced px-4 py-2 rounded-full text-gray-700 hover:text-primary transition-all duration-300 font-medium relative group">
+                        <span class="relative z-10">Contact</span>
+                        <span class="absolute inset-0 bg-gradient-to-r from-primary/10 to-accent/10 rounded-full scale-0 group-hover:scale-100 transition-transform duration-300"></span>
+                    </a>
+                    
+                    <!-- CV Download Button -->
+                    <a href="Anika Tabassum .pdf" download class="ml-4 px-6 py-2.5 bg-gradient-to-r from-primary via-accent to-secondary rounded-full text-white font-semibold shadow-lg hover:shadow-xl hover:scale-105 transform transition-all duration-300 flex items-center space-x-2">
+                        <i class="fas fa-download"></i>
+                        <span>Download CV</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden p-2 rounded-lg hover:bg-purple-50 transition-colors duration-300">
+                    <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path id="menuIcon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        <path id="closeIcon" class="hidden" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-white/95 backdrop-blur-xl border-t border-purple-100 shadow-2xl">
+            <div class="px-4 py-6 space-y-3">
+                <a href="#home" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-gradient-to-r hover:from-primary/10 hover:to-accent/10 hover:text-primary transition-all duration-300 font-medium">
+                    <i class="fas fa-home mr-3"></i>Home
+                </a>
+                <a href="#about" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-gradient-to-r hover:from-primary/10 hover:to-accent/10 hover:text-primary transition-all duration-300 font-medium">
+                    <i class="fas fa-user mr-3"></i>About
+                </a>
+                <a href="#skills" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-gradient-to-r hover:from-primary/10 hover:to-accent/10 hover:text-primary transition-all duration-300 font-medium">
+                    <i class="fas fa-code mr-3"></i>Skills
+                </a>
+                <a href="#projects" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-gradient-to-r hover:from-primary/10 hover:to-accent/10 hover:text-primary transition-all duration-300 font-medium">
+                    <i class="fas fa-project-diagram mr-3"></i>Projects
+                </a>
+                <a href="#experience" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-gradient-to-r hover:from-primary/10 hover:to-accent/10 hover:text-primary transition-all duration-300 font-medium">
+                    <i class="fas fa-briefcase mr-3"></i>Experience
+                </a>
+                <a href="#contact" class="block px-4 py-3 rounded-xl text-gray-700 hover:bg-gradient-to-r hover:from-primary/10 hover:to-accent/10 hover:text-primary transition-all duration-300 font-medium">
+                    <i class="fas fa-envelope mr-3"></i>Contact
+                </a>
+                <a href="Anika Tabassum .pdf" download class="block px-4 py-3 bg-gradient-to-r from-primary via-accent to-secondary rounded-xl text-white font-semibold text-center shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
+                    <i class="fas fa-download mr-2"></i>Download CV
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-particles"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Anika Tabassum</span>
+                </h1>
+                <p class="hero-subtitle">Computer Science Student & Aspiring Developer</p>
+                <p class="hero-description">
+                    Passionate about Machine Learning, Web Development, and creating innovative solutions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com" target="_blank" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="mailto:tabassumaniika43@gmail.com" class="social-icon"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:01601449931" class="social-icon"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="profile.jpg" alt="Anika Tabassum">
+                    <div class="image-glow"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                        I'm a Computer Science student at <strong>Jashore University of Science and Technology</strong>, 
+                        passionate about leveraging technology to solve real-world problems.
+                    </p>
+                    <div class="education-card">
+                        <div class="card-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="card-content">
+                            <h3>Education</h3>
+                            <p class="degree">B.Sc in Computer Science and Engineering</p>
+                            <p class="university">Jashore University of Science and Technology, Bangladesh</p>
+                            <p class="duration">Jan 2022 - Running</p>
+                            <p class="cgpa">CGPA: 3.66 / 4.00</p>
+                        </div>
+                    </div>
+                    <div class="interests">
+                        <h3>My Interests</h3>
+                        <div class="interest-items">
+                            <div class="interest-card">
+                                <i class="fas fa-code"></i>
+                                <h4>Front-end Development</h4>
+                                <p>Creating beautiful, responsive user interfaces with modern technologies.</p>
+                            </div>
+                            <div class="interest-card">
+                                <i class="fas fa-brain"></i>
+                                <h4>Machine Learning</h4>
+                                <p>Exploring Computer Vision and Neural Network Architectures.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Programming Languages</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C/C++</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-palette"></i>
+                        <h3>Frontend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML & CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">TailwindCSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-server"></i>
+                        <h3>Backend</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-database"></i>
+                        <h3>Database & DBMS</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">PostgreSQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">MySQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <div class="category-header">
+                        <i class="fas fa-robot"></i>
+                        <h3>Machine Learning / AI</h3>
+                    </div>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Model Training</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Data Pre-processing</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Neural Networks</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>StuAid - Desktop Application</h3>
+                        <p class="project-tech">
+                            <span class="tech-tag">JavaFX</span>
+                            <span class="tech-tag">Scene Builder</span>
+                        </p>
+                        <p class="project-description">
+                            A comprehensive desktop application for maintaining academic activities with an 
+                            intuitive interface built using JavaFX and Scene Builder.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>PaperSpace - Research Management</h3>
+                        <p class="project-tech">
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Python</span>
+                        </p>
+                        <p class="project-description">
+                            A web-based platform to manage and showcase research papers with a beautiful 
+                            front-end using Tailwind CSS and robust database schema using PostgreSQL and DDL.
+                        </p>
+                        <div class="project-links">
+                            <a href="https://github.com" target="_blank" class="project-link">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">
+                        <i class="fas fa-language"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>OCR for Bangla Handwriting</h3>
+                        <p class="project-tech">
+                            <span class="tech-tag">Deep Learning</span>
+                            <span class="tech-tag">YOLOv8</span>
+                            <span class="tech-tag">Python</span>
+                        </p>
+                        <p class="project-description">
+                            Undergraduate thesis project developing an OCR system for recognizing handwritten 
+                            Bangla text using YOLOv8 and EfficientNet Architecture with advanced data augmentation.
+                        </p>
+                        <div class="project-features">
+                            <p><i class="fas fa-check-circle"></i> Advanced data augmentation techniques</p>
+                            <p><i class="fas fa-check-circle"></i> Reduced error rate and improved accuracy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Research Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>Undergraduate Thesis</h3>
+                            <span class="timeline-date">Current</span>
+                        </div>
+                        <h4>OCR System for Recognizing Handwritten Bangla Text using Deep Learning</h4>
+                        <p class="timeline-supervisor">
+                            <i class="fas fa-user-tie"></i> Supervisor: Dr. A F M Shahab Uddin, Assistant Professor, JUST
+                        </p>
+                        <ul class="timeline-details">
+                            <li>Developing an OCR System for Bangla Handwriting using YOLOv8 and EfficientNet Architecture</li>
+                            <li>Applied advanced data augmentation techniques to reduce error rate and improve model accuracy</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Enhanced Contact Section with Tailwind -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-purple-50 via-pink-50 to-purple-50 relative overflow-hidden">
+        <!-- Decorative Elements -->
+        <div class="absolute top-0 left-0 w-72 h-72 bg-purple-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+        <div class="absolute bottom-0 right-0 w-72 h-72 bg-pink-300 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Title -->
+            <div class="text-center mb-16">
+                <h2 class="font-playfair text-4xl sm:text-5xl font-bold mb-4 bg-gradient-to-r from-primary via-accent to-secondary bg-clip-text text-transparent">
+                    Let's Connect
+                </h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-primary to-accent mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Contact Intro -->
+            <p class="text-center text-gray-600 text-lg max-w-3xl mx-auto mb-12 leading-relaxed">
+                I'm always open to discussing new opportunities, collaborations, or just having a chat 
+                about technology. Feel free to reach out through any of these channels!
+            </p>
+
+            <!-- Contact Cards Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <!-- Email Card -->
+                <a href="mailto:tabassumaniika43@gmail.com" class="group bg-white/70 backdrop-blur-lg rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-purple-100 hover:border-primary/50 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300 shadow-lg">
+                            <i class="fas fa-envelope text-white text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2 text-lg">Email</h4>
+                        <p class="text-primary text-sm font-medium break-words">tabassumaniika43@gmail.com</p>
+                    </div>
+                </a>
+
+                <!-- Phone Card -->
+                <a href="tel:01601449931" class="group bg-white/70 backdrop-blur-lg rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-purple-100 hover:border-primary/50 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-br from-secondary to-primary rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300 shadow-lg">
+                            <i class="fas fa-phone text-white text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2 text-lg">Phone</h4>
+                        <p class="text-primary text-sm font-medium">01601449931</p>
+                    </div>
+                </a>
+
+                <!-- LinkedIn Card -->
+                <a href="https://linkedin.com" target="_blank" class="group bg-white/70 backdrop-blur-lg rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-purple-100 hover:border-primary/50 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-br from-accent to-secondary rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300 shadow-lg">
+                            <i class="fab fa-linkedin text-white text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2 text-lg">LinkedIn</h4>
+                        <p class="text-primary text-sm font-medium">Connect on LinkedIn</p>
+                    </div>
+                </a>
+
+                <!-- GitHub Card -->
+                <a href="https://github.com" target="_blank" class="group bg-white/70 backdrop-blur-lg rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border border-purple-100 hover:border-primary/50 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary/5 to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 bg-gradient-to-br from-secondary to-accent rounded-2xl flex items-center justify-center mb-4 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-300 shadow-lg">
+                            <i class="fab fa-github text-white text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-gray-800 mb-2 text-lg">GitHub</h4>
+                        <p class="text-primary text-sm font-medium">View GitHub Profile</p>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Quick Contact Actions -->
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-16">
+                <a href="mailto:tabassumaniika43@gmail.com" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-primary via-accent to-secondary rounded-full text-white font-semibold shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 flex items-center justify-center space-x-2">
+                    <i class="fas fa-paper-plane"></i>
+                    <span>Send Me an Email</span>
+                </a>
+                <a href="Anika Tabassum .pdf" download class="w-full sm:w-auto px-8 py-4 bg-white border-2 border-primary rounded-full text-primary font-semibold shadow-lg hover:shadow-xl hover:bg-primary hover:text-white transform hover:scale-105 transition-all duration-300 flex items-center justify-center space-x-2">
+                    <i class="fas fa-download"></i>
+                    <span>Download My CV</span>
+                </a>
+            </div>
+
+            <!-- Reference Section -->
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-gradient-to-br from-purple-100/80 via-pink-100/80 to-purple-100/80 backdrop-blur-xl rounded-3xl p-8 shadow-xl border border-purple-200 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-primary/10 to-accent/10 rounded-full filter blur-3xl"></div>
+                    
+                    <h3 class="font-playfair text-2xl sm:text-3xl font-bold text-center mb-8 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent relative z-10">
+                        Reference
+                    </h3>
+                    
+                    <div class="bg-white/90 backdrop-blur-sm rounded-2xl p-6 sm:p-8 shadow-lg hover:shadow-xl transition-all duration-300 relative z-10">
+                        <div class="flex flex-col sm:flex-row items-center sm:items-start gap-6">
+                            <div class="w-20 h-20 bg-gradient-to-br from-primary via-accent to-secondary rounded-full flex items-center justify-center flex-shrink-0 shadow-xl">
+                                <i class="fas fa-user-graduate text-white text-3xl"></i>
+                            </div>
+                            <div class="text-center sm:text-left flex-1">
+                                <h4 class="font-playfair text-xl sm:text-2xl font-bold text-gray-800 mb-2">Dr. A F M Shahab Uddin</h4>
+                                <p class="text-primary font-semibold mb-1">Assistant Professor</p>
+                                <p class="text-gray-600 text-sm mb-1">Dept. of Computer Science and Technology</p>
+                                <p class="text-gray-600 text-sm mb-3">Jashore University of Science and Technology</p>
+                                <div class="flex items-center justify-center sm:justify-start space-x-2 text-gray-700">
+                                    <i class="fas fa-phone text-primary"></i>
+                                    <a href="tel:01722505335" class="font-medium hover:text-primary transition-colors">01722505335</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Anika Tabassum. Crafted with <i class="fas fa-heart"></i> and passion.</p>
+                <div class="footer-social">
+                    <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:tabassumaniika43@gmail.com"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
